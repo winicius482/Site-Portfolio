@@ -1,0 +1,262 @@
+html{
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg-page:#eff6ff;
+    --bg-section:#ffffff;
+    --bg-card:#ffffff;
+    --bg-card-hover:#eff6ff;
+    --text-base:#152433;
+    --text-muted:#475569;
+    --primary:#1d4ed8;
+    --primary-soft:#bfdbfe;
+    --accent:#0ea5e9;
+    --border:#dbeafe;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg, #f8fbff 0%, #eef5ff 60%, #f4f6f9 100%);
+    color:var(--text-base);
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    background:linear-gradient(135deg, #071a3e 0%, #122f5a 100%);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin:10px 0 20px;
+    font-size:1.2rem;
+    color:rgba(255,255,255,0.85);
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px;
+    margin-top:18px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:color 0.25s ease, transform 0.25s ease;
+}
+
+nav a:hover{
+    color:var(--accent);
+    transform:translateY(-1px);
+}
+
+section{
+    padding:70px 0;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0f172a;
+}
+
+h3{
+    color:#112d57;
+    margin-top:20px;
+    margin-bottom:15px;
+}
+
+#sobre ul{
+    list-style:none;
+    padding-left:0;
+}
+
+#sobre li{
+    background:rgba(59, 130, 246, 0.08);
+    padding:12px 20px;
+    margin-bottom:10px;
+    border-left:4px solid var(--primary);
+    border-radius:8px;
+    line-height:1.6;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap:20px;
+    align-items:stretch;
+}
+
+.card{
+    background:var(--bg-card);
+    padding:18px;
+    border-radius:16px;
+    border:1px solid rgba(15, 23, 42, 0.05);
+    box-shadow:0 18px 45px rgba(15, 23, 42, 0.06);
+    width:100%;
+    max-width:260px;
+    text-align:center;
+    transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 24px 60px rgba(15, 23, 42, 0.12);
+    border-color:rgba(59, 130, 246, 0.24);
+}
+
+.card.projeto{
+    max-width:420px;
+    min-height:520px;
+    padding:28px;
+    text-align:left;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    border:1px solid rgba(15, 23, 42, 0.08);
+}
+
+.card.projeto h3{
+    margin-bottom:14px;
+    color:#1f2937;
+}
+
+.card.projeto p,
+.card.projeto ul{
+    margin-bottom:14px;
+    color:#334155;
+    font-size:0.95rem;
+}
+
+.card.projeto ul{
+    padding-left:20px;
+}
+
+.card.projeto li{
+    margin-bottom:8px;
+}
+
+.project-highlight{
+    margin-top:8px;
+    padding:16px 18px;
+    border-left:4px solid var(--primary);
+    background:rgba(56, 189, 248, 0.1);
+    color:var(--text-base);
+    font-weight:600;
+    border-radius:12px;
+}
+
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.item{
+    background:var(--bg-section);
+    padding:22px;
+    border-left:5px solid var(--primary);
+    border-radius:16px;
+    box-shadow:0 16px 35px rgba(15, 23, 42, 0.07);
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.item:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 18px rgba(0,0,0,0.14);
+}
+
+.item h3{
+    color:var(--primary);
+}
+
+.course-title{
+    margin:8px 0 4px;
+    font-weight:700;
+    color:#0f172a;
+    font-size:1rem;
+}
+
+.education-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:14px;
+}
+
+.tag{
+    display:inline-block;
+    background:var(--primary-soft);
+    color:var(--primary);
+    padding:8px 12px;
+    border-radius:999px;
+    font-size:0.85rem;
+    line-height:1.3;
+}
+
+.projeto h3{
+    margin-bottom:10px;
+}
+
+#contato{
+    text-align:center;
+}
+
+#contato a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.1rem;
+    }
+
+    header p{
+        font-size:1rem;
+    }
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .card{
+        max-width:none;
+    }
+}
