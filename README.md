@@ -33,23 +33,20 @@ portfolio/
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/winicius482/Site-Portfolio.git
 ```
 
 2. Abra o arquivo `index.html` em seu navegador.
 
-Ou acesse a versão online (caso tenha publicado no GitHub Pages).
+Ou acesse a versão online: [portfoliowinicius.vercel.app](https://portfoliowinicius.vercel.app)
 
-## 📸 Captura de Tela
-
-Adicione uma imagem do site aqui para demonstrar o resultado final.
 
 ## 👨‍💻 Autor
 
-Seu Nome
+**Winicius César**
 
-- GitHub: https://github.com/seu-usuario
-- LinkedIn: https://linkedin.com/in/seu-perfil
+- GitHub: https://github.com/winicius482
+- LinkedIn: https://www.linkedin.com/in/winicius-cesar
 
 ## 📄 Licença
 
