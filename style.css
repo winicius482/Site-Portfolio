@@ -260,3 +260,30 @@ footer{
         max-width:none;
     }
 }
+
+/* Projetos: cards mais largos, quebrando em várias linhas */
+#projetos .cards{
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+#projetos .card.projeto{
+    max-width:none;
+}
+
+.card.projeto a,
+.projects-summary a,
+#contato a{
+    color:var(--primary);
+    font-weight:600;
+    text-decoration:none;
+}
+
+.card.projeto a:hover,
+.projects-summary a:hover,
+#contato a:hover{
+    text-decoration:underline;
+}
+
+#sobre p + p{
+    margin-top:12px;
+}
